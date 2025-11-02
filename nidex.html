@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>كاش بوينت | صفحة تعريفية</title>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --brand:#f7921e; --dark:#0e0f11; --ink:#1a1a1a; --muted:#8b9099; --b:#eceff3; --radius:14px;
+}
+*{box-sizing:border-box} html,body{margin:0}
+body{font-family:"Cairo",system-ui; color:var(--ink); line-height:1.9; background:#fff}
+.container{max-width:1050px; margin:auto; padding:0 20px}
+
+/* Header */
+header{
+  position:fixed; top:0; inset-inline:0; z-index:50;
+  background:linear-gradient(180deg,rgba(0,0,0,.6),rgba(0,0,0,0));
+  color:#fff;
+}
+.nav{height:68px; display:flex; align-items:center; justify-content:space-between; gap:12px}
+.brand{display:flex; align-items:center; gap:10px; font-weight:800}
+.brand img{height:34px; width:auto; filter:drop-shadow(0 2px 6px rgba(0,0,0,.35))}
+.nav a{color:#e5e7eb; text-decoration:none; font-weight:600}
+.nav a:hover{color:var(--brand)}
+
+/* Hero */
+.hero{
+  min-height:82vh; display:grid; place-items:center; position:relative; color:#fff; text-align:center;
+  background:url("assets/hero-bg.jpg") center/cover no-repeat fixed;
+}
+.hero::after{
+  content:""; position:absolute; inset:0;
+  background:linear-gradient(180deg,rgba(10,11,12,.75),rgba(10,11,12,.55));
+}
+.hero .inner{position:relative; z-index:1; padding:92px 16px 40px}
+.hero h1{margin:10px 0 12px; font-size:36px}
+.hero p{color:#e5e7eb; max-width:800px; margin:0 auto 16px}
+.cta{display:inline-flex; gap:10px; margin-top:8px}
+.btn{display:inline-block; padding:11px 18px; border-radius:12px; font-weight:800; text-decoration:none}
+.btn-brand{background:var(--brand); color:#111}
+.btn-ghost{border:1px solid rgba(255,255,255,.35); color:#fff}
+
+/* Sections */
+section{
+  padding:120px 0; /* ← هنا تمت إضافة المسافة بين الأقسام */
+}
+h2{font-size:26px; margin:0 0 8px}
+.lead{color:#5b6070; margin-bottom:22px}
+.card{background:#fff; border:1px solid var(--b); border-radius:var(--radius); padding:18px}
+.grid-3{display:grid; grid-template-columns:repeat(3,1fr); gap:14px}
+.grid-2{display:grid; grid-template-columns:1fr 1fr; gap:14px}
+
+/* Clients */
+.clients{display:grid; grid-template-columns:repeat(2,1fr); gap:12px}
+.client{height:96px; border:1px solid var(--b); border-radius:12px; display:grid; place-items:center; background:#fafafa; color:#777; font-weight:800}
+
+/* Contact */
+.contact{display:flex; align-items:center; justify-content:space-between; gap:14px; flex-wrap:wrap}
+.social a{display:inline-flex; align-items:center; gap:6px; margin-inline-start:12px; color:#333; text-decoration:none}
+.icon{width:22px; height:22px}
+
+/* Footer */
+footer{padding:24px 0; border-top:1px solid var(--b); color:#838792; font-size:14px}
+#home {
+    background-image: url(9ac183372d2822dadeef9bf4b65c1068.jpg);
+}
+#contact .card.contact .btn.btn-brand {
+    background-color: #FF6A00;
+}
+.inner .cta .btn.btn-brand {
+    background-color: #FF7A1D;
+}
+#home {
+    background-image: url(%D9%85%D8%AC%D9%84%D8%AF%20%D8%AC%D8%AF%D9%8A%D8%AF/9ac183372d2822dadeef9bf4b65c1068.jpg);
+}
+
+@media (max-width:900px){
+  .grid-3,.grid-2{grid-template-columns:1fr}
+  .hero h1{font-size:28px}
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="container nav">
+    <div class="brand">
+      <img src= "file:///C:/Users/fofoo/Downloads/pg-IqGmz_400x400.jpg" alt="كاش بوينت">
+      <div>كاش بوينت</div>
+    </div>
+    <nav class="menu">
+      <a href="#about">من نحن</a>
+      <a href="#services">الخدمات</a>
+      <a href="#contact">تواصل</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero" id="home" aria-label="Cash Point">
+  <div class="inner">
+<h1>كاش بوينت، شركة سعودية تجمع بين التقنية والإبداع لتقديم حلول تسويقية ذكية تدعم نمو العلامات التجارية</h1>
+    <div class="cta">
+      <a class="btn btn-brand" href="#about">تعرّف علينا</a>
+      <a class="btn btn-ghost" href="#services">خدماتنا</a>
+    </div>
+  </div>
+</section>
+
+<section id="services" class="container">
+  <h2>الخدمات</h2>
+  <div class="grid-3">
+    <div class="card"><strong>1- أنظمة نقاط البيع (POS)</strong><br>تهيئة وربط وتتبع فوري للأداء مع لوحات تحكم سهلة.</div>
+<div class="card"><strong>2- إنشاء وتصميم المتاجر الإلكترونية</strong><br>متاجر سريعة ومتجاوبة، متصلة بالدفع والشحن.</div>
+    <div class="card"><strong>3- التسويق الرقمي وإدارة المحتوى</strong><br>استراتيجية وهوية، إنتاج محتوى وجدولة نشر، وقياس نتائج.</div>
+    <div class="card"><strong>4- تطوير التطبيقات والأنظمة</strong><br>واجهات حديثة وتكاملات API تدعم النمو.</div>
+    <div class="card"><strong>5- الاستشارات التقنية</strong><br>تقييم حالي، خارطة طريق، وتحسين عملياتك رقمياً.</div>
+  </div>
+</section>
+
+<section id="about" class="container">
+  <h2>من نحن</h2>
+  <div class="card">
+    <p><strong>شريكك الرقمي نحو التحوّل الذكي.</strong><br>
+      كاش بوينت هي شركة سعودية متخصصة في تقديم الحلول التقنية والتسويقية الحديثة.</p>
+    <div class="grid-2">
+      <div>
+        <h3 style="margin:6px 0">رؤيتنا</h3>
+        <p>أن نكون الخيار الأول في المملكة لتقنيات نقاط البيع والتحول الرقمي.</p>
+      </div>
+      <div>
+        <h3 style="margin:6px 0">رسالتنا</h3>
+        <p>تقديم حلول تقنية مبتكرة تُسهّل العمل وتُعزز نمو العملاء بثقة واستدامة.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="team" class="container">
+  <h2>خدمة الفريق وإنجازه</h2>
+  <div class="card">
+    يقف خلف كاش بوينت فريق سعودي شغوف يمتلك خبرة حقيقية في التقنية والتسويق،
+    نفّذ عشرات المشاريع لعلامات تجارية ناجحة، وواصل الابتكار لتحقيق أفضل النتائج لعملائنا.
+  </div>
+</section>
+
+<section id="clients" class="container">
+  <h2>عملاؤنا</h2>
+  <div class="clients">
+  <img src= "مجلد جديد/--removebg-preview.png" width="200" height="180" alt=""/> 
+  <img src= "مجلد جديد/6015033056336922598_121.jpg" width="300" height="250" alt=""/> </div>
+</section>
+
+<section id="contact" class="container">
+  <h2>تواصل معنا</h2>
+  <div class="card contact">
+    <div><strong>رقم الجوال:</strong> <a href="tel:0538222090">0538222090</a></div>
+    <div class="social">
+	
+      <a href="" title="Instagram">
+		<img src= "مجلد جديد/instagram.png" width="20" height="20" alt=""/> إنستغرام</a>
+      <img src= "مجلد جديد/tiktok (1).png" width="20" height="20" alt=""/><a href="#" title="TikTok"> تيك توك</a>
+      <a href="https://wa.me/966501115597" target="_blank" rel="noopener" title="WhatsApp"> <img src= "مجلد جديد/whatsapp (2).png" width="20" height="20" alt=""/>واتساب</a>
+    </div>
+    <a class="btn btn-brand" href="tel:0538222090">اتصل الآن</a>
+  </div>
+</section>
+
+<footer>
+  <div class="container" style="display:flex; align-items:center; justify-content:space-between; gap:12px; flex-wrap:wrap">
+    <div>© 2025 كاش بوينت — جميع الحقوق محفوظة</div>
+  </div>
+</footer>
+
+</body>
+</html>
